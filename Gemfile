@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.2"
 # Security updates for Rails dependencies
 gem "json", ">= 2.19.2"
 gem "loofah", ">= 2.25.1"
-gem "action_text", ">= 8.1.2"
+gem "actiontext", ">= 8.1.2"
 
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
